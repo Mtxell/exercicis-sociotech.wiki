@@ -1,1 +1,1 @@
-![](file:///C:/Users/usuario/Desktop/Massana/4t/Sistemes/2/mapa-001.jpg)
+![mapa-001](https://user-images.githubusercontent.com/43794256/47082722-dfbed200-d20e-11e8-90a8-d19407a5efea.jpg)
