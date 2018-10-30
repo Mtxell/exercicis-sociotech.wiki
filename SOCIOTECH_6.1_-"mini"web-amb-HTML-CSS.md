@@ -1,0 +1,1 @@
+[Enllaç](https://github.com/Mtxell/exercicis-sociotech/blob/master/SOCIOTECH_6.1_%20%22mini%22web%20amb%20HTML+CSS)
