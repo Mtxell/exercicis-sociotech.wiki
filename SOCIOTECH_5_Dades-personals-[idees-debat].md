@@ -1,4 +1,11 @@
-Com les dades permeten millorar el servei de google:
+**ENUNCIAT**
+
+L’ús de dades personals 5 arguments a favor i 5 en contra.
+
+
+**EXERCICI**
+
+_Com les dades permeten millorar el servei de google:_
 + Google Maps et porta a llocs de forma més rápida. 
 + Google autocompleta les búsquedes .
 + Youtube troba els vídeos que vols veure. 
@@ -6,7 +13,7 @@ Com les dades permeten millorar el servei de google:
 + El buscador de Google t’ajuda a  trobar la teva informació.
 + Ajuda de l’asistent de google. 
 
-Com les dades permeten dubtar el servei de google:
+_Com les dades permeten dubtar el servei de google:_
 - S’ajusta el teu perfil.
 - Per més que s'esborri la informació, les dades no desapareixen
 - Dades de persones que no utilitzen aquestes xarxes. (ex. Facebook, Instagram...)
@@ -19,7 +26,7 @@ Com les dades permeten dubtar el servei de google:
 És realment necessari (no diguem ja bé) que una companyia ens conegui tan d'aprop i emmagatzemi informació que la majoria dels seus usuaris no sap que queda registrat? 
 [Dades personals, localització, el que veus - busques, aficions i gustos, reconocimient facial (facebook, instagram), videos vistos, apps que utilitze (apps d’Android permeten recol·lectar rich data),  edificis (casa, feina..), ]
 
-My Activity.
+**My Activity.**
 ![01](https://user-images.githubusercontent.com/43794256/47758072-ac1d8680-dca9-11e8-9774-c478f181d26a.jpg)
 ![02](https://user-images.githubusercontent.com/43794256/47758180-277f3800-dcaa-11e8-9525-8ebeb6a00efd.jpg)
 
