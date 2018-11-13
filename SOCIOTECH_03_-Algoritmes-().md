@@ -1,9 +1,11 @@
+/*En les nostres vides trobem algoritmes?! -tecnologies toves i dures- Projecte: _desalgortzar o **aumentar l'algoritme que trobem a nostres vides dia a dia**_ */
+
 /*Accions divendres 5 d’octubre + llista de tecnologies toves i dures (5-9)
 */
 
 touch  5oct				// per crear un nou arxiu en blanc anomenat “5oct”
 
-###  _casa.
+##  _casa.
 **mòbil**. connectat **wifi**
 **alarma** - apagar- aixecar – **obrir** l’armari – agafar la **tassa blava** – obrir la nevera – treure la llet – posar la llet al got. 
 
@@ -11,7 +13,7 @@ _[si el menjador està fosc; pujar les persianes amb les cintes. si no es sufici
 
 encendre el portàtil. _[si en algun moment surt l’alarma de poca bateria, connectar el carregador]_ **picar el botó** – col·locar la contrasenya – **enter**- amb la **pantalla tàctil** (ratolí) clicar al pdf – obrir el document _[**encendre l’ordinador** i la **impressora**]_– file – print – seleccionar: \\pc\Brother MFC - imprimir. _[si no imprimeix perquè no hi ha paper, extreure la safata i posar-ne] [si no imprimeix perquè li falta tinta, amb el teclat tàctil de la impressora clicar <cambiar cartucho>. aixecar la zona de l’ **escàner** – canviar la tinta]_
 
-### _menjar.
+## _menjar.
 **obrir** l’armari – agafar un got per calcular la quantitat d’arròs - rentar arròs 3 vegades –l’arròs amb aigua deixar reposar 30 min – (1 got d’arròs = 1,5 got d’aigua) - posar en una **olla al foc** - quan comenci a bullir tapar i reduir al mínim el foc-10 min – **remoure** , treure del foc – continua tapat i deixa 15 min. Extreure l’arròs a un bol - col·locar vinagre d’arròs – remoure sense xafar el gra. deixar a la taula i refredar.	    
 A part, posar un got de cafè amb sake. un de mirin i el doble d’un got de soja. posar en una **paella** al foc durant 20 minuts. extreure del foc – apagar – posar la salsa sobre l’arròs. 
 
