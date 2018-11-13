@@ -1,4 +1,4 @@
-/*En les nostres vides trobem algoritmes?! -tecnologies toves i dures- Projecte: _desalgortzar o **aumentar l'algoritme que trobem a nostres vides dia a dia**_ */
+/*En les nostres vides trobem algoritmes?! -tecnologies toves i dures- Projecte: _desalgoritzar o **augmentar l'algoritme que trobem a nostres vides dia a dia**_ */
 
 /*Accions divendres 5 d’octubre + llista de tecnologies toves i dures (5-9)
 */
