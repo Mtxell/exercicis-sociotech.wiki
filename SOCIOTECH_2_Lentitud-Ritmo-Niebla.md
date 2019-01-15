@@ -1,6 +1,6 @@
-Portar a terme, com a mínim, una de las tres estrategies que ens explica  Tiqqun a: _La pesadilla de un mundo en la red._ 
+Portar a terme, com a mínim, una de las tres estratègies que ens explica  Tiqqun a: _La pesadilla de un mundo en la red._ 
 
-Portar un registre d’aquest gest de desacelaració. (Diari, fotos, diagrama, codi...)
+Portar un registre d’aquest gest de desacceleració. (Diari, fotos, diagrama, codi...)
 
 >  **Lentitud** no es ir despacio, sino desacelerar: aprender a desconectar y desconectarnos de los flujos del capitalismo cibernético. Desconectar nuestra propia cabeza, en primer lugar. Es el arte de la interrupción: fuga, sabotaje sutil o levantamiento colectivo. Si la velocidad implica la respuesta automática y superficial, la insensibilización hacia el entorno, la irritación constante ante lo que nos hace obstáculo, la desaceleración de los flujos abre por el contrario la posibilidad del proceso y el encuentro. Permite darse tiempo. Para mirar hacia los lados y no sólo hacia adelante. Para ver, sentir o pensar las situaciones que habitamos. Para que lo nuevo pueda acontecer.
 
