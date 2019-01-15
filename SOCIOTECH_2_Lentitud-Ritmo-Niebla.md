@@ -9,7 +9,7 @@ Portar un registre d’aquest gest de desacelaració. (Diari, fotos, diagrama, c
 > **Niebla**. La HC, como hemos visto, gobierna extrayendo y procesando información, pero la información sólo es la parte codificable de la comunicación humana. La niebla sería la estrategia que confunde las exigencias de transparencia, de univocidad, de identificación. Lo que protege de la mirada inquisitorial ("¿quién eres?") y permite que una experiencia pueda darse, desarrollarse, encontrar su propio ritmo, sus propias palabras para nombrarse y compartirse (lo que podríamos llamar la “autogestión del sentido”).
 
 [ARTICLE  COMPLET](https://www.eldiario.es/interferencias/pesadilla-mundo-red_6_412668752.html)
-_La hipótesis cibernética_, del autor colectivo **Tiqqun**, denuncia la tiranía de la transparència.
+_La hipótesis cibernética_, de l'autor col·lectiu **Tiqqun**, denuncia la tirania de la transparència.
 
 # RESULTAT.
 El següent collage és el resum de les proves fetes durant la setmana. Provant inicialment l'estratègia ritme (maps-GPS, sistema, jocs) i posteriorment la lentitud (instagram, whatsapp).  
