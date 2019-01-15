@@ -1,25 +1,25 @@
 ![_mapa conceptual final](https://user-images.githubusercontent.com/43794256/51164340-e48e3300-189c-11e9-97e3-56aaa1988b55.jpg)
 
 
-## [SOCIOTECH_01](https://github.com/Mtxell/hola/wiki/SOCIOTECH_01)
+## [SOCIOTECH_1](https://github.com/Mtxell/hola/wiki/SOCIOTECH_01)
 
 Escollir i analitzar un **objecte connectat a la xarxa**. Responen a: _A quins àmbits afecta? Quines tecnologies estan implicades? Quins actors estan implicats? Quines implicacions polítiques tenen?_
 
 Objecte escollit: **Quadre de comandament** _**(Alarma de casa)**_
 
 
-## [SOCIOTECH_02](https://github.com/Mtxell/hola/wiki/SOCIOTECH_02)
+## [SOCIOTECH_2](https://github.com/Mtxell/hola/wiki/SOCIOTECH_02)
 
 Fer una de les tres estratègies (**lentitud**-**ritme**-**boira**) que descriu Tiqqun a l'[article](https://www.eldiario.es/interferencias/pesadilla-mundo-red_6_412668752.html).
 
 Portar un **registre** d’aquest gest de desacceleració. _(Diari, fotos, diagrama, codi...)_
 
 
-## [SOCIOTECH_03](https://github.com/Mtxell/hola/wiki/SOCIOTECH_03)
+## [SOCIOTECH_3](https://github.com/Mtxell/hola/wiki/SOCIOTECH_03)
 
 /*En les nostres vides trobem algoritmes?! -tecnologies toves i dures- Projecte: **desalgoritzar o augmentar l'algoritme que trobem a nostres vides dia a dia** */
 
-## [SOCIOTECH_04](https://github.com/Mtxell/hola/wiki/SOCIOTECH_04)
+## [SOCIOTECH_4](https://github.com/Mtxell/hola/wiki/SOCIOTECH_04)
 
 Realitzar un **diagrama de flux** amb l'exercici anterior. _Possibilitats que neixen_ [if/else]
 
